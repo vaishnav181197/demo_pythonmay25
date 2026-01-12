@@ -1,0 +1,26 @@
+=>React Data binding:-
+-----------------------
+
+1.string value - {}
+2.array of elements - {arrayvar.map(item=>())}
+
+=>React Event binding:-
+--------------------------
+
+function Component(){
+
+    const handleClick=()=>{
+        body
+    }
+
+    const handleClick2=(p1)=>{
+        conole.log(p1)
+    }
+
+    return (
+        <>
+            <button onClick={handleClick}>Click</button>
+            <button onClick={()=>{handleClick2(val1)}}>click2</button>
+        </>
+    )
+}
